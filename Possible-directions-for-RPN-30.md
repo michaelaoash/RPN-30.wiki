@@ -34,5 +34,4 @@ Basically there are two functionalities that can extend this calculator without 
 
 * I will also convert this to SwiftUI and make sure it works in Portrait, Landscape and then on iPad. Subsequently over time I will extend the functionality of this software, sort of like a mini Matlab, but something based on how I traverse the field of mathematics.
 
-
 ![RPN-30 Development Ideas](https://drive.google.com/file/d/10azzF5plovYF81RDyvdENEq7X_YTdNZ7/view?usp=sharing)
